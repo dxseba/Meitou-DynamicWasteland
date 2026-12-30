@@ -24,6 +24,7 @@ public sealed class DynamicWastelandMod : IMod, IModDataPhase
 
     public void Initialize(ModContext context)
     {
+        context.AddTranslations("MeitouRussian");
         context.AddSettings(Settings);
         TerritoryReady = TerritoryImage.Ensure(context.Folder);
         if (!TerritoryReady) context.Log("Dynamic Wasteland: the territory picture could not be written; towns only");

@@ -1,0 +1,493 @@
+msgid ""
+msgstr ""
+"Language: ru_RU\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "offline (local templates)"
+msgstr "Без сети (локальные шаблоны)"
+
+msgid "at peace, no active truces"
+msgstr "в мирное время, без активных перемирий"
+
+msgid "Dynamic Wasteland"
+msgstr "Динамическая Пустошь"
+
+msgid "HIRE OUT"
+msgstr "СДАТЬ ВНАЁМ"
+
+msgid "At war with"
+msgstr "На войне с"
+
+msgid "LEVY (2000)"
+msgstr "Леви (2000)"
+
+msgid "FOUND FAITH"
+msgstr "Найденная вера"
+
+msgid "FOUND COMPANY"
+msgstr "ОСНОВНАЯ КОМПАНИЯ"
+
+msgid "Decrees need the rank of Commander."
+msgstr "Декреты требуют звания командира."
+
+msgid "WAR (30)"
+msgstr "Война (30)"
+
+msgid "TREATY (20)"
+msgstr "Договор (20)"
+
+msgid "BLACKMAIL"
+msgstr "Блэкмейл"
+
+msgid "No missions on the board."
+msgstr "Никаких миссий на борту."
+
+msgid "Enabled"
+msgstr "Включено"
+
+msgid "[World] Enabled: master switch of the political simulation."
+msgstr "[World] Включено: мастер-переключатель политической симуляции."
+
+msgid "Tick hours"
+msgstr "Пик часов"
+
+msgid "[World] TickHours: every X in-game hours the political simulation advances (12 = twice a day)."
+msgstr "[World] TickHours: каждые X часов в игре политическая симуляция продвигается вперед (12 = два раза в день)."
+
+msgid "War intensity"
+msgstr "Интенсивность войны"
+
+msgid "[World] WarIntensity: controls declarations, offensives and peace; marches and battles remain real."
+msgstr "[World] Интенсивность войны: контроль над декларациями, наступлением и миром; марши и сражения остаются реальными."
+
+msgid "Dynamic wars"
+msgstr "Динамические войны"
+
+msgid "[World] DynamicWars: nations declare wars on their own."
+msgstr "[World] Динамические войны: нации объявляют войны самостоятельно."
+
+msgid "Territory changes"
+msgstr "Территория меняется"
+
+msgid "[World] TerritoryChanges: towns change owner after a won assault."
+msgstr "[World] Территориальные изменения: города меняют владельца после выигранного нападения."
+
+msgid "World battles only"
+msgstr "Только мировые сражения"
+
+msgid "[World] WorldBattlesOnly: a town changes hands only after a real army marched on it."
+msgstr "[World] Только в мировых боях: город переходит из рук в руки только после того, как на него наступает настоящая армия."
+
+msgid "Conquest garrison"
+msgstr "Гарнизон Завоевания"
+
+msgid "[World] ConquestGarrison: a captured town gets garrison squads of its new owner."
+msgstr "[World] Завоевательный Гаррисон: захваченный город получает гарнизонные отряды своего нового владельца."
+
+msgid "Garrison squads"
+msgstr "Отряды гарнизона"
+
+msgid "[World] ConquestGarrisonMax: garrison squads spawned per conquest."
+msgstr "[World] ConquestGarrisonMax: гарнизонные отряды рождались за завоевание."
+
+msgid "News popups"
+msgstr "Всплывающие окна"
+
+msgid "[World] NewsPopups: major events as on-screen messages."
+msgstr "[World] NewsPopups: основные события как на экране сообщения."
+
+msgid "Battle popups"
+msgstr "Боевые всплывающие окна"
+
+msgid "[World] NewsPopupBattles: also a message for battles (off: news feed only)."
+msgstr "[World] NewsPopupBattles: также сообщение для сражений (выключено: только лента новостей)."
+
+msgid "News kept"
+msgstr "Новости сохранены"
+
+msgid "[World] MaxNews: entries kept in the panel's news feed."
+msgstr "[World] MaxNews: записи, хранящиеся в ленте новостей панели."
+
+msgid "Alliances"
+msgstr "Альянсы"
+
+msgid "[Diplomacy] Alliances: friendly nations swear mutual defence; allies may join a war."
+msgstr "[Diplomacy] Союзы: дружественные страны клянутся взаимной обороной; союзники могут вступить в войну."
+
+msgid "Diplomacy"
+msgstr "Дипломатия"
+
+msgid "Negotiated peace"
+msgstr "Переговорный мир"
+
+msgid "[Diplomacy] NegotiatedPeace: worn-out nations sign peace and a truce."
+msgstr "[Diplomacy] Мирные переговоры: изношенные страны подписывают мир и перемирие."
+
+msgid "Truce days"
+msgstr "Дни перемирия"
+
+msgid "[Diplomacy] TruceDays: base truce length after a treaty."
+msgstr "[Diplomacy] Дни перемирия: длина перемирия после заключения договора."
+
+msgid "Economy"
+msgstr "Экономика"
+
+msgid "[Economy] Enabled: national treasuries from taxes and trade, minus army upkeep."
+msgstr "[Economy] Включено: национальные казначейские обязательства от налогов и торговли, за вычетом содержания армии."
+
+msgid "Tax per worker"
+msgstr "Налог на одного работника"
+
+msgid "[Economy] TaxPerWorker: Cats a day per working citizen."
+msgstr "[Economy] Работник такси: катов в день на одного работающего гражданина."
+
+msgid "Trade income"
+msgstr "Торговый доход"
+
+msgid "[Economy] TradeIncomePerEconomyPoint: Cats a day per economy point."
+msgstr "[Economy] TradeIncomePerEconomyPoint: катов в день на единицу экономики."
+
+msgid "Soldier wage"
+msgstr "Солдатская зарплата"
+
+msgid "[Economy] SoldierWage: Cats a day per soldier."
+msgstr "[Economy] Заработная плата: катов в день на одного солдата."
+
+msgid "Political map"
+msgstr "Политическая карта"
+
+msgid "[Map] Overlay: owner colours on the world map's towns."
+msgstr "[Map] Оверлей: цвета владельцев на картах городов мира."
+
+msgid "Map"
+msgstr "Карта"
+
+msgid "Territory transparency"
+msgstr "Прозрачность территории"
+
+msgid "[Map] BlobAlpha: 0.10 almost solid, 0.80 very faint."
+msgstr "[Map] БлобАльфа: 0.10 почти твердый, 0.80 Очень слабый."
+
+msgid "Excluded factions"
+msgstr "Исключенные фракции"
+
+msgid "[ExcludedFactions]: faction string ids never simulated, separated by commas."
+msgstr "[ExcludedFactions]: фракционные струнные идентификаторы никогда не моделируются, разделенные запятыми."
+
+msgid "Dynamic Wasteland panel"
+msgstr "Динамическая панель Wasteland"
+
+msgid "The Hungry Band"
+msgstr "Голодный оркестр"
+
+msgid "Ashen Covenant"
+msgstr "Эхнанский завет"
+
+msgid "Dust Wardens"
+msgstr "Охранники пыли"
+
+msgid "Free Company of the Wastes"
+msgstr "Свободная компания отходов"
+
+msgid "The Broken Chain"
+msgstr "Сломанная цепь"
+
+msgid "Children of the Drought"
+msgstr "Дети от засухи"
+
+msgid "Iron Remnant"
+msgstr "Железный остаток"
+
+msgid "Red Sand Brotherhood"
+msgstr "Красный песок Братство"
+
+msgid "The Unbowed"
+msgstr "Непокоренный"
+
+msgid "Salt Prophets"
+msgstr "Соль пророков"
+
+msgid "Black Market Union"
+msgstr "Союз черного рынка"
+
+msgid "The Last Watch"
+msgstr "Последние часы"
+
+msgid " Rebels"
+msgstr " Повстанцы"
+
+msgid "{0} enlisted in the army of {1}."
+msgstr "{0} Завербован в армию {1}."
+
+msgid "{0} was promoted to {1} in the army of {2}."
+msgstr "{0} был повышен до {1} В армии из {2}."
+
+msgid "{0} tore up its truce with {1} and marched to war. Even its own people call the ruler an oathbreaker."
+msgstr "{0} Разорвать перемирие с {1} И двинулись на войну. Даже собственный народ называет правителя клятвенником."
+
+msgid "{0} declared war on {1} ({2})."
+msgstr "{0} Объявленная война {1} ({2})."
+
+msgid "{0} ordered a levy in {1} ({2} Cats)."
+msgstr "{0} Заказывал сборы в {1} ({2} катов."
+
+msgid "Faith of the Wanderer"
+msgstr "Вера Странника"
+
+msgid "{0} founds {1}"
+msgstr "{0} найденные {1}"
+
+msgid "{0} founded a mercenary company. Hire it out to a nation on the WORLD tab."
+msgstr "{0} Он основал наемническую компанию. Наймите его для нации на вкладке «Мир»."
+
+msgid "{0} now serves {1} ({2} Cats/tick)."
+msgstr "{0} Сейчас служит {1} ({2} катов / тик."
+
+msgid "{0} sets a bounty near {1}."
+msgstr "{0} Приближает к себе блаженство {1}."
+
+msgid "{0} paid you {1} Cats for the bounty."
+msgstr "{0} платил вам {1} катов за вознаграждение."
+
+msgid "{0} pulled back. The moment was not right."
+msgstr "{0} отодвинулся назад. Момент был неподходящий."
+
+msgid "Your spy"
+msgstr "Твой шпион"
+
+msgid "{0} was imprisoned on charges of treason."
+msgstr "{0} Был заключен в тюрьму по обвинению в государственной измене."
+
+msgid "Scandal in {0}: {1} {2}."
+msgstr "Скандал в {0}: {1} {2}."
+
+msgid "{0} pales as you hint at what you know. They will remember this"
+msgstr "{0} бледнеет, когда вы намекаете на то, что знаете. Они будут помнить об этом."
+
+msgid "and they will fear you. (Leverage gained)"
+msgstr "И они будут бояться вас."
+
+msgid "{0} publicly admitted that they {1} rather than yield to blackmail, and named an outsider as the extortionist."
+msgstr "{0} публично признали, что они {1} Вместо того, чтобы поддаваться шантажу, он назвал аутсайдера вымогателем."
+
+msgid "{0} seemed offended by your advance."
+msgstr "{0} Казалось, ты обиделся на свой аванс."
+
+msgid "{0} responded warmly to your flirtation."
+msgstr "{0} Тепло откликнулся на ваш флирт."
+
+msgid "{0} wants to remain friends for now."
+msgstr "{0} Он хочет остаться друзьями на данный момент."
+
+msgid "{0} returned your feelings. You are now dating."
+msgstr "{0} Вернул свои чувства. Ты сейчас встречаешься."
+
+msgid "{0} accepted your proposal! You are now married."
+msgstr "{0} Примите ваше предложение! Теперь ты женат."
+
+msgid "{0} begins"
+msgstr "{0} Начинается"
+
+msgid "The Great Drought of {1}"
+msgstr "Великая засуха {1}"
+
+msgid "The Plague of {0}"
+msgstr "Чума, которую {0}"
+
+msgid "The Exodus from {0}"
+msgstr "Исход из {0}"
+
+msgid "The Trade Boom of {0}"
+msgstr "Торговый бум в {0}"
+
+msgid "The Collapse of the {0} mines"
+msgstr "Коллапс The Collapse of the {0} мины"
+
+msgid "The Slave Revolt of {0}"
+msgstr "Восстание рабов {0}"
+
+msgid "The Beasts of {0}"
+msgstr "Звери из {0}"
+
+msgid "The Ruin of {0}"
+msgstr "Разорение руин {0}"
+
+msgid "The Tribune of {0}"
+msgstr "Трибуна из {0}"
+
+msgid "The Black Famine"
+msgstr "Черный голод"
+
+msgid "{0} comes to an end"
+msgstr "{0} подходит к концу"
+
+msgid "Iron Jackals"
+msgstr "Железные шакалы"
+
+msgid "Dust Lions"
+msgstr "Пылевые львы"
+
+msgid "Red Cloaks"
+msgstr "Красные плащи"
+
+msgid "Grey Fangs"
+msgstr "Серые клыки"
+
+msgid "Bone Crows"
+msgstr "Кровавые вороны"
+
+msgid "Your company"
+msgstr "Ваша компания"
+
+msgid "{0} founds the {1}"
+msgstr "{0} Найденные {1}"
+
+msgid "{0} hires {1}"
+msgstr "{0} нанимать {1}"
+
+msgid "{0} ({1}) left {2} unpaid and now fights for {3}."
+msgstr "{0} ({1}) слева {2} Неоплачиваемый и теперь борющийся за {3}."
+
+msgid "{0} left {1}'s service: the treasury missed the contracts."
+msgstr "{0} левый {1}Служба: казначейство пропустило контракты."
+
+msgid "{0} emerges within {1}"
+msgstr "{0} появляется внутри {1}"
+
+msgid "{0} declares war on {1}"
+msgstr "{0} Объявляем войну {1}"
+
+msgid "alliance with {0}"
+msgstr "союз с {0}"
+
+msgid "{0} and {1} sign peace"
+msgstr "{0} и {1} Подпиши мир"
+
+msgid "{0} breaks the alliance with {1}"
+msgstr "{0} Разорвать союз с {1}"
+
+msgid "{0} and {1} forge an alliance"
+msgstr "{0} и {1} Формировать альянс"
+
+msgid "Path of Kral"
+msgstr "Путь Крала"
+
+msgid "The Queen's Song"
+msgstr "Песня королевы"
+
+msgid "Narko's Heresy"
+msgstr "Ересь Нарко"
+
+msgid "{0} converts to {1}"
+msgstr "{0} конвертировать в {1}"
+
+msgid "{0} split from {1} after rejecting the authority of the central faith."
+msgstr "{0} отделяться от {1} Отвергнув власть центральной веры."
+
+msgid "Cult of {0}"
+msgstr "Культ {0}"
+
+msgid "{0} gathered followers and proclaimed {1}{2}. Authorities watch the cult with suspicion."
+msgstr "{0} Собрали последователей и провозгласили {1}{2}. Власти с подозрением следят за культом."
+
+msgid "{0} marches on {1}"
+msgstr "{0} марши на {1}"
+
+msgid "{0} repels the attack on {1}"
+msgstr "{0} отражать нападение на {1}"
+
+msgid "{0} wins near {1}"
+msgstr "{0} Победа рядом {1}"
+
+msgid "{0} took {1} from {2}."
+msgstr "{0} принимать {1} из {2}."
+
+msgid "{0} can no longer pay its soldiers. Desertions and unrest are spreading."
+msgstr "{0} Они больше не могут платить своим солдатам. Дезертирства и беспорядки распространяются."
+
+msgid "{0} was appointed {1} of {2} in {3}."
+msgstr "{0} был назначен {1} из {2} в {3}."
+
+msgid "A goat"
+msgstr "Коза"
+
+msgid "{0} dies in {1}"
+msgstr "{0} умереть в {1}"
+
+msgid "{0} crowned in {1}"
+msgstr "{0} коронованный в {1}"
+
+msgid "{0} elected in {1}"
+msgstr "{0} избираемый в {1}"
+
+msgid "{0} won with {1}% of the vote and took power in {2}. Tally: {3}."
+msgstr "{0} с победой {1}Процент голосов и власть в стране {2}. Талли: {3}."
+
+msgid "{0} seizes power in {1}"
+msgstr "{0} захватывает власть в {1}"
+
+msgid "{0} attempted a failed coup in {1} and was stripped of military authority for treason."
+msgstr "{0} Попытка неудачного переворота в {1} Он был лишен военной власти за государственную измену."
+
+msgid "{0} government changed from {1} to {2}."
+msgstr "{0} Правительство изменилось с {1} то {2}."
+
+msgid "{0} entered a civil war. {1} formed the {2} and seized {3}."
+msgstr "{0} вступил в гражданскую войну. {1} образовавшийся {2} захваченный ими {3}."
+
+msgid "Free City of {0}"
+msgstr "Свободный город {0}"
+
+msgid "{0} of {1} marries into {2} of {3}. Blood opens a claim."
+msgstr "{0} из {1} жениться на {2} из {3}. Кровь открывает претензию."
+
+msgid "{0} settlements are starving. The roads fill with the displaced."
+msgstr "{0} Населенные пункты голодают. Дороги заполняются перемещенными лицами."
+
+msgid "{0} lost a food caravan on the road."
+msgstr "{0} На дороге пропал пищевой караван."
+
+msgid "Raiders intercepted part of a {0} food caravan."
+msgstr "Рейдеры перехватили часть одного из {0} Караван еды."
+
+msgid "{0} and {1} swear mutual defence. If one is attacked, the other may join the war."
+msgstr "{0} и {1} Клянусь взаимной обороной. Если один из них подвергнется нападению, другой может присоединиться к войне."
+
+msgid "Truce with "
+msgstr "Перемирие с "
+
+msgid "Truce ({0}d)"
+msgstr "Перемирие.{0}d)"
+
+msgid "{0} at war with {1}"
+msgstr "{0} на войне с {1}"
+
+msgid "You serve no nation."
+msgstr "Ты не служишь нации."
+
+msgid "{0} of {1}"
+msgstr "{0} из {1}"
+
+msgid "Merit {0}  Influence {1}"
+msgstr "заслуга {0}  влияние {1}"
+
+msgid "Bounty for {0} near {1}: {2} Cats"
+msgstr "Награда за {0} близость {1}: {2} катов"
+
+msgid "Tribute to {0}: pay {1} Cats for its favour"
+msgstr "Дань уважения {0}Оплата {1} катов в свою пользу"
+
+msgid "Famine relief for {0}: pay {1} Cats"
+msgstr "Облегчение голода для {0}Оплата {1} катов"
+
+msgid "{0}: {1} towns, authority {2}"
+msgstr "{0}: {1} Города, власть {2}"
+
+msgid "{0}: {1} men, {2}"
+msgstr "{0}: {1} мужчины, {2}"
+
+msgid "Caravans on the road: {0}"
+msgstr "Караваны на дороге: {0}"
+
+msgid "{0}: {1} people, food {2}, unrest {3}"
+msgstr "{0}: {1} Люди, еда {2}Беспорядки {3}"
